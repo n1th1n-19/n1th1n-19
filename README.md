@@ -43,11 +43,11 @@
 
 | Project | Release | Date |
 | :--- | :--- | :--- |
+| [phone](https://github.com/n1th1n-19/phone) | [v0.3.1](https://github.com/n1th1n-19/phone/releases/tag/v0.3.1) | 2026-11-29 |
 | [w-one](https://github.com/n1th1n-19/w-one) | [v0.1.2](https://github.com/n1th1n-19/w-one/releases/tag/v0.1.2) | 2026-11-21 |
 | [DARKMARK](https://github.com/n1th1n-19/DARKMARK) | [v3.4.1](https://github.com/n1th1n-19/DARKMARK/releases/tag/v3.4.1) | 2026-11-20 |
 | [Tag-Team](https://github.com/n1th1n-19/Tag-Team) | [v0.4.10](https://github.com/n1th1n-19/Tag-Team/releases/tag/v0.4.10) | 2026-11-13 |
 | [ember](https://github.com/n1th1n-19/ember) | [v0.1.4](https://github.com/n1th1n-19/ember/releases/tag/v0.1.4) | 2026-11-13 |
-| [Bezels](https://github.com/n1th1n-19/Bezels) | [v0.2.0](https://github.com/n1th1n-19/Bezels/releases/tag/v0.2.0) | 2026-11-09 |
 
 <!-- releases:end -->
 
